@@ -6,7 +6,9 @@ A CDK stack (Python) that provisions an S3 bucket and a Lambda function. Wheneve
 
 ## Architecture
 
-> The full diagram is in [`architecture.excalidraw`](./architecture.excalidraw). Open it at [excalidraw.com](https://excalidraw.com) via **Open > Load from file**.
+> The full editable diagram is in [`architecture.excalidraw`](./architecture.excalidraw). Open it at [excalidraw.com](https://excalidraw.com) via **Open > Load from file**.
+
+![Architecture Diagram](./architecture.png)
 
 ```
 Developer / CI
